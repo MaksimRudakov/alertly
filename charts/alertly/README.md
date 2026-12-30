@@ -8,7 +8,7 @@ Webhook-to-Telegram bridge for Alertmanager and Kubewatch
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | Maksim Rudakov |  | <https://github.com/MaksimRudakov> |
 
@@ -90,4 +90,3 @@ Webhook-to-Telegram bridge for Alertmanager and Kubewatch
 | terminationGracePeriodSeconds | int | `30` | Grace period before SIGKILL. |
 | tolerations | list | `[]` | Pod tolerations. |
 | topologySpreadConstraints | list | `[]` | Pod topology spread constraints. |
-

@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 
 ## [Unreleased]
 
+### Security
+- **Go 1.26.12** (was 1.26.10 in the 0.9.1 image): fixes four HIGH CVEs in the standard library — CVE-2026-97044 (`net/http`), CVE-2026-97048, CVE-2026-97049, CVE-2026-97053; `golang:1.26-alpine` base image digest refreshed.
+
+### Fixed
+- CI: `helm-docs` is pinned to v1.15.1 instead of `@latest` — 1.16.0 requires Go 1.27 and broke the `chart-lint` job; `charts/alertly/README.md` regenerated with it.
+
 ## [0.9.1] - 2026-11-02
 
 Security patch: Go 1.26.10 and a faster Slack Socket Mode shutdown. No configuration changes.
