@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 
 ## [Unreleased]
 
+## [0.9.2] - 2026-12-30
+
+Security patch: Go 1.26.12. No configuration changes.
+
 ### Security
 - **Go 1.26.12** (was 1.26.10 in the 0.9.1 image): fixes four HIGH CVEs in the standard library — CVE-2026-97044 (`net/http`), CVE-2026-97048, CVE-2026-97049, CVE-2026-97053; `golang:1.26-alpine` base image digest refreshed.
 
@@ -262,7 +266,8 @@ Runtime behaviour unchanged vs `v0.0.2`. This release bumps the image tag to kee
 - Helm chart `charts/alertly` (version 0.0.1, appVersion 0.0.1): Deployment/Service/ConfigMap/Secret/ServiceAccount/Ingress (opt-in) + `extraManifests` escape hatch for PodMonitor/PDB/NetworkPolicy. Published to GitHub Pages (`helm repo add`) and OCI (`oci://ghcr.io/maksimrudakov/charts`). Both tarball and OCI manifest cosign-signed.
 - New alertmanager template: `Alert Name`, `Severity`, `Runbook URL` formatting; `generatorURL` is no longer emitted.
 
-[Unreleased]: https://github.com/MaksimRudakov/alertly/compare/v0.9.1...HEAD
+[Unreleased]: https://github.com/MaksimRudakov/alertly/compare/v0.9.2...HEAD
+[0.9.2]: https://github.com/MaksimRudakov/alertly/compare/v0.9.1...v0.9.2
 [0.9.1]: https://github.com/MaksimRudakov/alertly/compare/v0.9.0...v0.9.1
 [0.9.0]: https://github.com/MaksimRudakov/alertly/compare/v0.8.0...v0.9.0
 [0.8.0]: https://github.com/MaksimRudakov/alertly/compare/v0.7.4...v0.8.0
