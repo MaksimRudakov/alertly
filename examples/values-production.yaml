@@ -3,7 +3,7 @@
 # Install:
 #   helm install alertly alertly/alertly \
 #     --namespace monitoring-system --create-namespace \
-#     --version 0.9.1 \
+#     --version 0.9.2 \
 #     -f examples/values-production.yaml
 #
 # Prerequisites:
